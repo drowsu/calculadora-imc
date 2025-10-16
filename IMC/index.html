@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de IMC</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: #6d6c6c;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            background-color: rgb(196, 223, 241);
+            background-image: url(https://th.bing.com/th/id/R.90047461f21530eb4c95d954c44ad8c9?rik=uTZDT2TxG9WVnw&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2f8%2fb%2fc%2f1183994-cool-healthy-food-wallpaper-1920x1200-for-samsung-galaxy.jpg&ehk=OyjFXnsEV29wgMIwoJRb7ypHhIGQTpSjqkMRTKmhKtg%3d&risl=&pid=ImgRaw&r=0);
+
+        }
+
+        .box {
+            border-radius: 10px;
+            margin-top: 200px;
+            height: 500px;
+            width: 450px;
+            box-shadow: 0px 0px 5px 0px #888888;
+            background-color: #ffffff;
+        }
+
+        .box h1 {
+            text-align: center;
+            padding-top: 25px
+        }
+
+        form {
+            text-align: center;
+            font-weight: bold;
+            font-size: larger;
+            padding: 30px;
+        }
+
+        input {
+            background-color: rgb(196, 223, 241);
+            text-align: center;
+            margin: 10px;
+            margin-top: 50px;
+            border-radius: 5px;
+            border-style: none;
+            width: 150px;
+            height: 20px;
+
+        }
+
+        button {
+            border-style: none;
+            margin-top: 50px;
+            padding: 20px 15px;
+            background-color: rgb(196, 223, 241);
+            border-radius: 5px;
+            font-size: larger;
+            font-weight: bold;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: rgb(128, 197, 240);
+            color: #ffffff;
+            cursor: pointer;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 40px;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>Calculadora de IMC</h1>
+        <form>
+            <div class="TypeBox">
+                <label for="peso">Peso:</label>
+                <input type="number" id="peso" name="peso">
+            </div>
+
+            <div class="TypeBox">
+                <label for="altura">Altura:</label>
+                <input type="number" id="altura" name="altura">
+            </div>
+
+            <button type="button" onclick="CalcularImc()">Calcular</button>
+            <p id="resultado" name="resultado" class="resultado"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
